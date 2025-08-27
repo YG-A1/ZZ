@@ -1,0 +1,103 @@
+
+syntax = "proto3";
+
+package user;
+
+option go_package=".;user";
+//注册
+message UserRegisterReq {
+  string phone = 1;
+  string password=2;
+}
+
+message UserRegisterResp {
+  string greet = 1;
+}
+//登录
+message UserLoginReq {
+  string phone = 1;
+  string password=2;
+  string sendCode=3;
+  int64 userId=4;
+}
+
+message UserLoginResp {
+  int64 id=1;
+  string greet = 2;
+}
+//短信
+message SendSmsReq {
+  string phone = 1;
+ string source=2;
+}
+
+message SendSmsResp {
+
+  string greet = 2;
+}
+//发布商品
+message GoodAddReq {
+  int64 good_id = 1;//商品id
+  string good_name=2;//名称
+  string description=3;//描述
+  int64 brand_id=4;//品牌id
+  int64 category_id=5;//分类id
+  float price=6;//价格
+  int64 stock=7;//库存
+  int64 sales_count=8;//销量
+  string battery_health=9;//电池健康度
+  string appearance_grade=10;//外观等级
+  string functional_grade=11;//功能等级
+  int64 condition_id=12;//商品状态id
+  string is_offcial_certified=13;//能否官方认证
+  string delivery_tag=14;//配送标签
+}
+
+message GoodAddResp {
+
+  string greet = 2;
+}
+//商品列表
+message GoodListReq {
+
+}
+
+message GoodListResp {
+
+  repeated GoodList list=1;
+}
+message GoodList{
+  int64 good_id = 1;//商品id
+  string good_name=2;//名称
+  string description=3;//描述
+  int64 brand_id=4;//品牌id
+  int64 category_id=5;//分类id
+  float price=6;//价格
+  int64 stock=7;//库存
+  int64 sales_count=8;//销量
+  string battery_health=9;//电池健康度
+  string appearance_grade=10;//外观等级
+  string functional_grade=11;//功能等级
+  int64 condition_id=12;//商品状态id
+  string is_offcial_certified=13;//能否官方认证
+  string delivery_tag=14;//配送标签
+}
+//商品详情
+message GoodShowReq {
+
+  string good_name=2;
+}
+
+message GoodShowResp {
+
+  repeated GoodList list=1;
+}
+
+service User {
+  rpc UserRegister(UserRegisterReq) returns (UserRegisterResp);
+  rpc UserLogin(UserLoginReq) returns (UserLoginResp);
+  rpc SendSms(SendSmsReq) returns (SendSmsResp);
+  rpc GoodAdd(GoodAddReq) returns (GoodAddResp);
+  rpc GoodList(GoodListReq) returns (GoodListResp);
+  rpc GoodShow(GoodShowReq) returns (GoodShowResp);
+}

@@ -1,0 +1,10 @@
+Mysql:
+  User: root
+  Password: "04819B92E9A561CD696C3FB75EAF6162"
+  Host: 14.103.235.217
+  Port: 3306
+  Database: zz
+Redis:
+  Addr: 14.103.235.217:6379
+  Passwd: "04819B92E9A561CD696C3FB75EAF6162"
+  Db: 0

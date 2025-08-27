@@ -1,0 +1,345 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="GoORMHelperCache">
+    <option name="schemaMapping">
+      <map>
+        <entry key="Conf">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/service/appconfig/config.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="CustomClaims">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/service/pkg/jwt.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="Good">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/api/request/user.go" />
+              <option value="file://$PROJECT_DIR$/rpc/init/mysql/init.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="GoodAddReq">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/rpc/proto/user.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="GoodAddResp">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/rpc/proto/user.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="Goods">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/api/request/user.go" />
+              <option value="file://$PROJECT_DIR$/rpc/init/mysql/init.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="JWT">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/service/pkg/jwt.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="SendSmsReq">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/rpc/proto/user.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="SendSmsResp">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/rpc/proto/user.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="UnimplementedUserServer">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/rpc/proto/user_grpc.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="UserLoginReq">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/rpc/proto/user.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="UserLoginResp">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/rpc/proto/user.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="UserRegisterReq">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/rpc/proto/user.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="UserRegisterResp">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/rpc/proto/user.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="UserServer">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/service/internal/login/user.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="Users">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/api/request/user.go" />
+              <option value="file://$PROJECT_DIR$/rpc/init/mysql/init.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="userClient">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/rpc/proto/user_grpc.pb.go" />
+            </set>
+          </value>
+        </entry>
+        <entry key="x">
+          <value>
+            <set>
+              <option value="file://$PROJECT_DIR$/rpc/proto/user.pb.go" />
+            </set>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="scannedPathMapping">
+      <map>
+        <entry key="file://$PROJECT_DIR$/api/client/client.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756285245056" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/api/consts/consts.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756112142942" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/api/main.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756200994627" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/api/request/user.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756219200612" />
+              <option name="schema">
+                <list>
+                  <option value="Users" />
+                  <option value="Goods" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/api/router/api.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756285301994" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/api/router/user.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756287424497" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/rpc/grpc/grpc.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1755779274228" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/rpc/init/mysql/init.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756303209842" />
+              <option name="schema">
+                <list>
+                  <option value="Users" />
+                  <option value="Goods" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/rpc/init/mysql/mysql.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756200383164" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/rpc/init/redis/redis.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1755784703126" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/rpc/proto/user.pb.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756116042005" />
+              <option name="schema">
+                <list>
+                  <option value="UserRegisterReq" />
+                  <option value="UserRegisterResp" />
+                  <option value="UserLoginReq" />
+                  <option value="UserLoginResp" />
+                  <option value="SendSmsReq" />
+                  <option value="SendSmsResp" />
+                  <option value="GoodAddReq" />
+                  <option value="GoodAddResp" />
+                  <option value="x" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/rpc/proto/user_grpc.pb.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756116042005" />
+              <option name="schema">
+                <list>
+                  <option value="userClient" />
+                  <option value="UnimplementedUserServer" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/service/appconfig/config.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1755784591967" />
+              <option name="schema">
+                <list>
+                  <option value="Conf" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/service/internal/login/user.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756285244971" />
+              <option name="schema">
+                <list>
+                  <option value="UserServer" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/service/internal/register.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1755850839973" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/service/main.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756114192128" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/service/pkg/ALiYun.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756086677412" />
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/service/pkg/jwt.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756112001096" />
+              <option name="schema">
+                <list>
+                  <option value="CustomClaims" />
+                  <option value="JWT" />
+                </list>
+              </option>
+            </ScannedPath>
+          </value>
+        </entry>
+        <entry key="file://$PROJECT_DIR$/service/server/user.go">
+          <value>
+            <ScannedPath>
+              <option name="lastModified" value="1756285244917" />
+            </ScannedPath>
+          </value>
+        </entry>
+      </map>
+    </option>
+    <option name="tableStructMapping">
+      <map>
+        <entry key="conf" value="Conf" />
+        <entry key="custom_claims" value="CustomClaims" />
+        <entry key="good" value="Good" />
+        <entry key="good_add_req" value="GoodAddReq" />
+        <entry key="good_add_resp" value="GoodAddResp" />
+        <entry key="goods" value="Goods" />
+        <entry key="jwt" value="JWT" />
+        <entry key="send_sms_req" value="SendSmsReq" />
+        <entry key="send_sms_resp" value="SendSmsResp" />
+        <entry key="unimplemented_user_server" value="UnimplementedUserServer" />
+        <entry key="user_client" value="userClient" />
+        <entry key="user_login_req" value="UserLoginReq" />
+        <entry key="user_login_resp" value="UserLoginResp" />
+        <entry key="user_register_req" value="UserRegisterReq" />
+        <entry key="user_register_resp" value="UserRegisterResp" />
+        <entry key="user_server" value="UserServer" />
+        <entry key="users" value="Users" />
+        <entry key="x" value="x" />
+      </map>
+    </option>
+    <option name="lastTimeChecked" value="1756170142671" />
+  </component>
+</project>
